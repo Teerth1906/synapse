@@ -1,0 +1,61 @@
+# Bench notes
+
+These are the measurements behind the tracker settings. The quoted distances and angles are pose targets. All camera tests used a MacBook Pro with an M1 Pro and 16 GB of memory.
+
+## 01 · Can palm width separate a turn from a step back?
+
+[Manual measurements](01-depth/manual.csv) from nine 640 × 480 images. The four clicks mark the index and little finger bases, the wrist and the middle finger base.
+
+| Trial | Pose | Width | Height |
+|---|---|---:|---:|
+| B1 | 60 cm, straight | 59.12 px | 91.26 px |
+| C3 | 40 cm, turned 45° | 59.47 px | 130.58 px |
+
+The projected width of a flat palm scales roughly with cos(turn angle) / distance. The two poses look similar along one axis. Adding height helped separate them, but tipping the fingertips toward the lens could also shorten that measurement. Depth stays fixed for the first cursor test.
+
+## 02 · What did the webcam actually deliver?
+
+The [camera benchmark](02-camera/benchmark-timings.csv) skipped ten frames and timed roughly five seconds per request with the preview off. Asking for 320 × 240 returned 640 × 480. Asking for 4K returned 1552 × 1552. Only the [synthetic test](02-camera/synthetic-timings.csv) converted a full 3840 × 2160 array.
+
+At 640 × 480, capture and color conversion ran at 30.19 FPS. The mean time inside the color conversion call was 0.255 ms. These are different measurements. Neither measures hand-to-screen latency.
+
+The original benchmark used opencv-python 5.1.0.95. The tracker environment uses the contrib build of the same release. Use a separate environment with numpy 2.5.5 and opencv-python 5.1.0.95 to reproduce the original setup exactly at the package level.
+
+## 03 · How much can the controller trust a frame?
+
+The tracker requires 21 finite image points and a width and height of at least one pixel. Width runs from point 5 to 17, height from 0 to 9, and pinch gap from 4 to 8. The cursor reference averages points 0, 5, 9, 13 and 17.
+
+- [Nine repeat poses](03-tracking/comparison.csv) — Each measurement came from the end of a successful three-second hold. Turning at 40 cm reduced mean width by 29.5% and mean height by 0.4%. Recreating a pose introduces positioning error.
+- [480p](03-tracking/480p.csv) and [720p](03-tracking/720p.csv) — The live tracker also drew and displayed the skeleton. These rates include work absent from the camera benchmark.
+- [480p hold](03-tracking/steady-480p.csv) and [720p hold](03-tracking/steady-720p.csv) — Width varied by 0.49% and 2.30% respectively, measured as sample standard deviation divided by mean across ten one-second samples. Framing differed between holds.
+- [Five-minute run](03-tracking/endurance.csv) — 8,979 usable results in 300.02 seconds. The longest gap between results was 112 ms.
+- [Hand removal](03-tracking/recovery.csv) — Ten returns, five under one second. The timer started at a keypress, so it included the time needed to move back into view.
+
+### The sideways trial
+
+All 1,443 frames in [twelve short tests](03-tracking/environment.csv) passed the geometry check. In trial 11 I started with a fist and opened my hand sideways around two seconds in. I kept the [full sequence](03-tracking/sideways.csv) as a mixed pose.
+
+After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing each thumb–index gap by its own frame’s width gave a median ratio of **7.45**. Width is a poor scale reference when the palm turns edge-on. The [gesture checks](03-tracking/checks.csv) also showed that a fist can look like a pinch. Before connecting a gripper, test both palm orientation and the posture of the other fingers.
+
+## Repeat a run
+
+From the repository root, follow the [setup instructions](../README.md#run-the-tracker). Choose one command at a time.
+
+```sh
+python first_frame.py --practice
+python camera_lab.py synthetic --seconds 2
+python camera_lab.py benchmark --seconds 5
+python hand_lab.py --live --mode poses
+python hand_lab.py --live --mode motion --size 480
+python hand_lab.py --live --mode motion --size 720
+python hand_lab.py --live --mode steady --size 480
+python hand_lab.py --live --mode checks
+python hand_lab.py --live --mode environment
+python hand_lab.py --live --mode recovery
+python hand_lab.py --live --mode endurance
+python hand_report.py
+```
+
+Press Space to start each prompted trial. During recovery, press Space again once the hand is fully out of view. The camera benchmark replaces its last local CSV in `camera-runs/`. Tracking sessions have separate folders in `hand-runs/`. The report compares motion runs against the published MacBook baselines.
+
+For offline checks, run `python -m unittest discover -s tests`. To redraw the three poses with the Python standard library, run `python tools/plot_poses.py`.

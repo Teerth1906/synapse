@@ -1,0 +1,16 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.DS_Store
+.mpl/
+.pytest_cache/
+.ruff_cache/
+.env*
+*.task
+hand-runs/
+camera-runs/
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
