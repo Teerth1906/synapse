@@ -1,0 +1,7 @@
+id,shoulder_lift_deg,gravity_z_m_s2,final_lift_deg,abs_error_deg,tool_z_mm,max_contacts,peak_final_speed_deg_s,notes
+1,-15,-9.81,,,,,,
+2,-15,0,,,,,,
+3,0,-9.81,,,,,,
+4,0,0,,,,,,
+5,15,-9.81,,,,,,
+6,15,0,,,,,,

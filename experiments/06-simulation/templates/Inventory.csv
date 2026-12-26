@@ -1,0 +1,7 @@
+name,joint_min_rad,joint_max_rad,ctrl_min_rad,ctrl_max_rad,positive_motion,observation
+shoulder_pan,,,,,,
+shoulder_lift,,,,,,
+elbow_flex,,,,,,
+wrist_flex,,,,,,
+wrist_roll,,,,,,
+gripper,,,,,,

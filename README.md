@@ -1,6 +1,14 @@
 # Synapse
 
-I’m building a webcam controller for an SO-101 arm. So far I can steer a cursor with my palm. I’m still figuring out how to reach and pinch independently.
+I’m building a webcam controller for an SO-101 arm. My palm can steer a cursor on my MacBook. I’m testing the arm separately in MuJoCo while I work out why some hand movements trigger two commands.
+
+![The simulated SO-101 with the joints and gripper reference labeled](experiments/06-simulation/figures/atlas.png)
+
+## The shoulder went past 15°
+
+I asked the shoulder for 15° and got 15.038° at the end of the move. When I went back through the samples, I found it had swung past 20° first. The point I was tracking on the gripper dipped **34 mm below its final height**.
+
+[Watch the simulation (MP4)](experiments/06-simulation/Synapse-06.mp4) · [Trial 4 and how to run it](experiments/06-simulation/README.md) · [Journal 06](experiments/06-simulation/Journal-06.md)
 
 ## Why the gripper is still disconnected
 

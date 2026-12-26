@@ -20,3 +20,7 @@ cursor-runs*/
 !experiments/04-cursor/trial26.png
 gesture-runs/
 !experiments/05-gestures/trial8.png
+!experiments/06-simulation/figures/*.png
+!experiments/06-simulation/Synapse-06.mp4
+/experiments/06-simulation/menagerie/
+/experiments/06-simulation/runs/

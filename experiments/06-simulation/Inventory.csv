@@ -1,0 +1,7 @@
+name,joint_min_rad,joint_max_rad,ctrl_min_rad,ctrl_max_rad,positive_motion,observation
+shoulder_pan,-1.91986,1.91986,-1.91986,1.91986,pan,15 deg gives XYZ change [-12.2684 -91.2289  -0.    ] mm on shoulder chain
+shoulder_lift,-1.7453293,1.7453293,-1.74533,1.74533,lift axis,15 deg gives XYZ change [ 22.516   -0.     -87.8312] mm on upper_arm chain
+elbow_flex,-1.69,1.69,-1.69,1.69,bend elbow,15 deg gives XYZ change [ -5.6633  -0.     -76.6965] mm on lower_arm chain
+wrist_flex,-1.658063,1.658063,-1.65806,1.65806,flex wrist,15 deg gives XYZ change [ -2.3757  -0.     -41.6133] mm on wrist chain
+wrist_roll,-2.7438473,2.8412063,-2.74385,2.84121,axial roll,15 deg gives XYZ change [-2.0000e-04  3.1267e+00 -2.0060e-01] mm on gripper chain
+gripper,-0.174533,1.7453292,-0.17453,1.74533,open jaw,60 deg gives XYZ change [-0.0003 -0.      0.0012] mm on moving_jaw_so101_v1 chain

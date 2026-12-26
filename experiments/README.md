@@ -51,6 +51,10 @@ After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing eac
 
 [Why tipping my fingertips closed the gripper](05-gestures/README.md)
 
+## 06 · SO-101 simulation
+
+[Shoulder overshoot, wrist roll and gravity](06-simulation/README.md) · [Full journal](06-simulation/Journal-06.md)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.
