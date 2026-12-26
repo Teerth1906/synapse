@@ -14,3 +14,7 @@ camera-runs/
 *.jpg
 *.jpeg
 *.png
+
+cursor-runs*/
+04b-reference.csv
+!experiments/04-cursor/trial26.png

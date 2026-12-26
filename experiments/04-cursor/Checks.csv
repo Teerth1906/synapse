@@ -1,0 +1,21 @@
+test,trial,input_type,expected,observed,pass,notes
+bounds,L,live,within ±100,"(-100.00, 3.25)",pass,Second run. Both runs in attempts.csv
+bounds,R,live,within ±100,"(100.00, -1.54)",pass,Second run. Both runs in attempts.csv
+bounds,U,live,within ±100,"(-7.95, 100.00)",pass,Second run. Both runs in attempts.csv
+bounds,D,live,within ±100,"(7.68, -100.00)",pass,Second run. Both runs in attempts.csv
+bounds,UL,live,within ±100,"(-100.00, 100.00)",pass,Second run. Both runs in attempts.csv
+bounds,UR,live,within ±100,"(100.00, 100.00)",pass,Second run. Both runs in attempts.csv
+bounds,LL,live,within ±100,"(-100.00, -100.00)",pass,Second run. Both runs in attempts.csv
+bounds,LR,live,within ±100,"(100.00, -100.00)",pass,Second run. Both runs in attempts.csv
+loss,1,live,"freeze, wait, deliberate resume","Frozen, waited, Space resume",pass,
+loss,2,live,"freeze, wait, deliberate resume","Frozen, waited, Space resume",pass,
+loss,3,live,"freeze, wait, deliberate resume","Frozen, waited, Space resume",pass,
+loss,4,live,"freeze, wait, deliberate resume",Manual pause before loss,fail,
+loss,5,live,"freeze, wait, deliberate resume","Frozen, Space before wait completed",fail,
+loss,6,live,"freeze, wait, deliberate resume","Frozen, waited, Space resume",pass,
+loss,7,live,"freeze, wait, deliberate resume","Frozen, waited, Space resume",pass,
+loss,8,live,"freeze, wait, deliberate resume","Frozen, Space before wait completed",fail,
+loss,9,live,"freeze, wait, deliberate resume","Frozen, Space before wait completed",fail,
+loss,10,live,"freeze, wait, deliberate resume","Frozen, Space before wait completed",fail,
+gap,1,synthetic,pause at 200 ms,"[258.87, 258.91, 252.74] ms",pass,Cursor froze before applying new coordinates in all three tests
+continuous,1,live,"60 s, ≥25 FPS, ≥95% usable","60.042 s, 23.98 FPS, 100% usable",partial,FPS below 25. Availability passed. No pauses.

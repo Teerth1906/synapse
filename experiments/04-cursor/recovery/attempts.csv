@@ -1,0 +1,8 @@
+trial,calibration,target_x,target_y,result,seconds,endpoint_error,notes
+1-loss-1,1,,,pass,6.601576125001884,,
+1-loss-2,1,,,fail,1.297890499998175,,pause without loss
+1-loss-3,1,,,pass,5.338259042000573,,
+1-loss-4,1,,,fail,0.030214458998671034,,pause without loss
+1-loss-5,1,,,pass,5.604114666999521,,
+1-loss-6,1,,,fail,0.3669662080028502,,pause without loss
+1-loss-7,1,,,fail,0.9665121660000295,,pause without loss

@@ -13,6 +13,12 @@ These are the measurements behind the tracker settings. The quoted distances and
 
 The projected width of a flat palm scales roughly with cos(turn angle) / distance. The two poses look similar along one axis. Adding height helped separate them, but tipping the fingertips toward the lens could also shorten that measurement. Depth stays fixed for the first cursor test.
 
+Here’s the same experiment with MediaPipe tracking the knuckles. Look at the last two hands. Their widths are nearly identical, but the wrist-to-knuckle distance changes by about 43 pixels.
+
+![Hand landmarks at a common scale. The farther palm is 56 pixels wide and 84 high. The turned palm is 58 pixels wide and 127 high.](poses.svg)
+
+*One frame from each of three live holds. Orange measures palm width, teal measures height. [Measurements](03-tracking/poses.csv) · [Plot script](../tools/plot_poses.py)*
+
 ## 02 · What did the webcam actually deliver?
 
 The [camera benchmark](02-camera/benchmark-timings.csv) skipped ten frames and timed roughly five seconds per request with the preview off. Asking for 320 × 240 returned 640 × 480. Asking for 4K returned 1552 × 1552. Only the [synthetic test](02-camera/synthetic-timings.csv) converted a full 3840 × 2160 array.
@@ -37,9 +43,13 @@ All 1,443 frames in [twelve short tests](03-tracking/environment.csv) passed the
 
 After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing each thumb–index gap by its own frame’s width gave a median ratio of **7.45**. Width is a poor scale reference when the palm turns edge-on. The [gesture checks](03-tracking/checks.csv) also showed that a fist can look like a pinch. Before connecting a gripper, test both palm orientation and the posture of the other fingers.
 
+## 04 and 04.5 · Palm to cursor
+
+[Calibration, target timing and recovery tests](04-cursor/README.md)
+
 ## Repeat a run
 
-From the repository root, follow the [setup instructions](../README.md#run-the-tracker). Choose one command at a time.
+From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.
 
 ```sh
 python first_frame.py --practice

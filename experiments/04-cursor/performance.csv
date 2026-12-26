@@ -1,0 +1,2 @@
+trial,seconds,frames,fps,usable_pct,intervals_over_150ms,max_ms,pauses,reduction_pct
+8-performance-1,60.0420522910008,1440,23.98319086464387,100.0,0,77.98387500042736,0,19.76182380513928

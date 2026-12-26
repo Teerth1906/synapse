@@ -1,29 +1,16 @@
 # Synapse
 
-Webcam hand tracking for an SO-101 teleoperation project.
+I’m building a webcam controller for an SO-101 arm. Right now my palm steers a dot in a square on my MacBook. Depth is fixed and the arm is disconnected.
 
-Two of my first measurements were **0.35 pixels apart**. In one photo my palm faced the camera at 60 cm. In the other it was turned sideways at 40 cm. If I used apparent palm width to control reach, turning my wrist could pull the arm back.
+I hit all 27 targets on the first scored run. Then I looked at the slowest one.
 
-Here’s the same experiment with MediaPipe tracking the knuckles. Look at the last two hands. Their widths are nearly identical, but the wrist-to-knuckle distance changes by about 43 pixels.
+![Trial 26. The cursor traveled from the lower left toward the upper right. Its distance to the target had already fallen from 207 to 97 units when timing began.](experiments/04-cursor/trial26.png)
 
-![Hand landmarks at a common scale. The farther palm is 56 pixels wide and 84 high. The turned palm is 58 pixels wide and 127 high.](experiments/poses.svg)
+On trial 26 I was **53% of the way there before the clock started**. The program showed the yellow target during a 0.6 s warmup. I kept the original scores and changed the controller to hide the target until timing begins.
 
-*One frame from each of three live holds. Orange measures palm width, teal measures height. [Measurements](experiments/03-tracking/poses.csv) · [Plot script](tools/plot_poses.py)*
+[Trial data and timing fix](experiments/04-cursor/README.md) · [Earlier camera and hand experiments](experiments/README.md)
 
-## What works
-
-The MacBook camera tracks one hand and measures palm position, orientation cues and thumb–index separation. The next test is steering a virtual cursor with the palm center while keeping depth fixed. The SO-101 is still disconnected.
-
-| Moving hand, 60 seconds | Loop FPS | Frames with usable landmarks |
-|---|---:|---:|
-| 640 × 480 | 29.89 | 1,778 / 1,794 |
-| 1280 × 720 | 28.11 | 1,679 / 1,687 |
-
-I’m keeping 640 × 480. Both runs tracked every processed frame after the first second, and the smaller frames left more time for drawing and control.
-
-The hardest case so far was [turning my palm edge-on](experiments/README.md#the-sideways-trial). The tracker found a hand in all 119 frames, even as the measurement I wanted to use for grip became unreliable.
-
-## Run the tracker
+## Try the cursor
 
 Tested on an M1 Pro Mac with Python 3.12. Camera capture uses AVFoundation. Run from the repository root.
 
@@ -35,14 +22,20 @@ curl -fL https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_la
 python hand_lab.py
 ```
 
-The last command checks a blank image with the camera off. Expect `No hand`. Then start the preview.
+The last command checks a blank frame with the camera off. Expect `No hand`. To open the webcam, run the revised controller.
 
 ```sh
-python hand_lab.py --live --size 480
+python cursor_04b.py
 ```
 
-Press **Space** to log measurements, **S** to save a skeleton plot and **Q** to quit. Live processing stays on the Mac. The tracker saves coordinates and derived plots locally, without webcam photos. Use `--index 1` to try another camera.
+1. Hold your palm facing the camera. Tap **Space** and hold still for two seconds at each prompt: neutral, left, right, up, down.
+2. Bring the ring back to the center dot and tap **Space** to start moving it.
+3. Press **P** for nine practice targets or **T** for the scored run. Stay inside each circle for half a second. **Q** quits.
 
-[Experiment notes and commands](experiments/README.md) · [Google Hand Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Python) · [SO-101](https://huggingface.co/docs/lerobot/main/en/so101)
+If tracking drops, the dot freezes. Bring your hand back, wait two seconds, line up the ring and dot, then tap **Space** again. This is still under test. The last live run ended after [seven scored recovery attempts](experiments/04-cursor/recovery/attempts.csv).
+
+For the hand skeleton alone, run `python hand_lab.py --live --size 480`. The cursor moves only inside its own window. Local runs are ignored by Git.
+
+[MediaPipe Hand Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Python) · [SO-101](https://huggingface.co/docs/lerobot/main/en/so101)
 
 Teerth Mevada · Codex assisted with code, analysis and documentation.
