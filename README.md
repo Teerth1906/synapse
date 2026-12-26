@@ -38,4 +38,4 @@ For the hand skeleton alone, run `python hand_lab.py --live --size 480`. The cur
 
 [MediaPipe Hand Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Python) · [SO-101](https://huggingface.co/docs/lerobot/main/en/so101)
 
-Teerth Mevada · Codex assisted with code, analysis and documentation.
+Teerth Mevada · Analysis and Documentation.
