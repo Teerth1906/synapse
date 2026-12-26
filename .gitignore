@@ -24,3 +24,5 @@ gesture-runs/
 !experiments/06-simulation/Synapse-06.mp4
 /experiments/06-simulation/menagerie/
 /experiments/06-simulation/runs/
+!experiments/07-kinematics/results/*.png
+/experiments/07-kinematics/runs/

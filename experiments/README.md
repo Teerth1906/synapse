@@ -55,6 +55,10 @@ After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing eac
 
 [Shoulder overshoot, wrist roll and gravity](06-simulation/README.md) · [Full journal](06-simulation/Journal-06.md)
 
+## 07 · Forward kinematics and workspace
+
+[Explore 3,000 poses](07-kinematics/README.md) · [Joint angles and contact IDs](07-kinematics/results/Workspace.csv) · [Full journal](07-kinematics/Journal-07.md)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

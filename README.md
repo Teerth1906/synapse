@@ -1,8 +1,18 @@
 # Synapse
 
-I’m building a webcam controller for an SO-101 arm. My palm can steer a cursor on my MacBook. I’m testing the arm separately in MuJoCo while I work out why some hand movements trigger two commands.
+I’m building a webcam controller for an SO-101 arm. I can steer a cursor with my palm. Before connecting that to the arm, I wanted to know where the gripper could go and what might get in the way.
 
 ![The simulated SO-101 with the joints and gripper reference labeled](experiments/06-simulation/figures/atlas.png)
+
+## The gripper was 192 mm off the floor. The arm still hit itself.
+
+I sampled 3,000 poses in MuJoCo. In 214 of them the gripper reference was above the floor and the simulator still reported contact. I pulled up sample 467 to see what had happened. The arm had folded back far enough for the lower arm to touch the shoulder.
+
+![Top and side views of 3,000 simulated poses. Orange marks contact. The star marks the farthest horizontal reach I found.](experiments/07-kinematics/results/03-Workspace.png)
+
+The purple star is sample 2865, the farthest I got from the base horizontally at **479.37 mm**. I checked each pose separately. I still need to check the motion between them.
+
+[Explore the poses and repeat the experiment](experiments/07-kinematics/README.md) · [Journal 07](experiments/07-kinematics/Journal-07.md)
 
 ## The shoulder went past 15°
 
