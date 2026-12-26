@@ -47,6 +47,10 @@ After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing eac
 
 [Calibration, target timing and recovery tests](04-cursor/README.md)
 
+## 05 · Reach, tilt and pinch
+
+[Why tipping my fingertips closed the gripper](05-gestures/README.md)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

@@ -18,3 +18,5 @@ camera-runs/
 cursor-runs*/
 04b-reference.csv
 !experiments/04-cursor/trial26.png
+gesture-runs/
+!experiments/05-gestures/trial8.png

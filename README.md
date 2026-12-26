@@ -1,6 +1,18 @@
 # Synapse
 
-I’m building a webcam controller for an SO-101 arm. Right now my palm steers a dot in a square on my MacBook. Depth is fixed and the arm is disconnected.
+I’m building a webcam controller for an SO-101 arm. So far I can steer a cursor with my palm. I’m still figuring out how to reach and pinch independently.
+
+## Why the gripper is still disconnected
+
+I tipped my fingertips toward the camera without trying to pinch. The virtual gripper closed anyway. A fraction of a second later the tracker put my hand **71.84 cm** away. I was aiming for 40.
+
+![Trial 8. Gripper opening falls to zero just before the distance estimate peaks. Gaps mark rejected frames.](experiments/05-gestures/trial8.png)
+
+The gripper closed on all three fingertip tilts. I’d gotten all 30 distance zones right with my palm upright, so I would’ve missed the problem if I’d stopped there.
+
+[Entry 05 measurements and setup](experiments/05-gestures/README.md) · [All experiments](experiments/README.md)
+
+## The cursor test
 
 I hit all 27 targets on the first scored run. Then I looked at the slowest one.
 
@@ -8,7 +20,7 @@ I hit all 27 targets on the first scored run. Then I looked at the slowest one.
 
 On trial 26 I was **53% of the way there before the clock started**. The program showed the yellow target during a 0.6 s warmup. I kept the original scores and changed the controller to hide the target until timing begins.
 
-[Trial data and timing fix](experiments/04-cursor/README.md) · [Earlier camera and hand experiments](experiments/README.md)
+[Trial data and timing fix](experiments/04-cursor/README.md)
 
 ## Try the cursor
 
@@ -22,7 +34,9 @@ curl -fL https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_la
 python hand_lab.py
 ```
 
-The last command checks a blank frame with the camera off. Expect `No hand`. To open the webcam, run the revised controller.
+For the reach, tilt and pinch tests, run `python gesture_lab.py` after setup. [Calibration and keys](experiments/05-gestures/README.md#repeat-the-test)
+
+`python hand_lab.py` checks a blank frame with the camera off. Expect `No hand`. To open the webcam, run the revised controller.
 
 ```sh
 python cursor_04b.py
