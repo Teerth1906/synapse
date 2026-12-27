@@ -1,0 +1,1 @@
+time_s,id,mode,phase,state,valid,geometry,age_ms,height_px,width_px,pinch_px,ph,apparent_cm,tilt_deg,opening_pct,close_state,goal_dx_mm,request_x_mm,ik_error_mm,goal_roll_deg,goal_jaw_deg,pan_deg,lift_deg,elbow_deg,flex_deg,roll_deg,jaw_deg,x_mm,y_mm,z_mm,contacts,jump_deg,accepted,reason

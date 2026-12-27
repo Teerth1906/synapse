@@ -69,6 +69,12 @@ I used the last pose as the starting point for the next one. I reached all 12 ta
 
 [Run the controller](09-live/README.md) · [Journal 09](09-live/Journal-09.md) · [Target times](09-live/results/Targets.csv)
 
+## 09.5 · Reach, wrist roll and pinch
+
+I hit all 15 reach targets. My wrist turned the right way on every turn, but only 8 of 15 holds landed within 5° of the cue. Even when I thought I was holding my hand upright, the median reading was −4.71°.
+
+[Gesture lab](09.5-gestures/README.md) · [Journal 09.5](09.5-gestures/Journal-09.5.md) · [Roll measurements](09.5-gestures/results/gestures/Trials.csv)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

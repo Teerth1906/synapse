@@ -1,0 +1,7 @@
+joint,min_rad,max_rad
+shoulder_pan,-1.91986,1.91986
+shoulder_lift,-1.7453293,1.7453293
+elbow_flex,-1.69,1.69
+wrist_flex,-1.658063,1.658063
+wrist_roll,-2.7438473,2.8412063
+gripper,-0.174533,1.7453292

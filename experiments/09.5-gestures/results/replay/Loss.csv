@@ -1,0 +1,2 @@
+id,mode,invalid_s,return_s,manual_resume_s,drift_deg,auto_resume,first_jump_deg,notes
+L3,grip,2.4,4.4,6.733333333333334,0.0,0,1.99999999999999,"SIMULATED offline I1 invalid segment at 334.9092791669973 s, 27 samples extended to 2 s. Scripted jaw commands and Space."

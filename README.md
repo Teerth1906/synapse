@@ -1,8 +1,16 @@
 # Synapse
 
-I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gripper left, right, up and down with my palm. For this first run I kept the reach and jaw opening fixed.
+I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gripper left, right, up and down with my palm. I’ve also tried reaching forward, turning the wrist and pinching, one at a time.
 
 ![Paused preview with the hand tracker, simulated arm and two markers showing where I’m aiming and where the gripper is](experiments/09-live/results/Hand-2058.png)
+
+## I got five pinches in a row. Then I tipped my hand.
+
+I kept my thumb and index finger apart and bent my fingertips toward the webcam. At 2.44 seconds the controller asked for **1.89% opening**. It also put my hand 63 cm from the lens. I’d started around 40 cm away.
+
+I’d frozen the simulated arm for this test so I could watch what each gesture was asking it to do. I’m keeping pinch separate from reach until I can tell those movements apart.
+
+[See the two signals](experiments/09.5-gestures/figures/05-Interference.png) · [Run the experiment](experiments/09.5-gestures/README.md) · [Journal 09.5](experiments/09.5-gestures/Journal-09.5.md)
 
 ## Why did it take me 2.45 seconds to move down 25 mm?
 
@@ -42,7 +50,7 @@ I asked the shoulder for 15° and got 15.038° at the end of the move. When I we
 
 [Watch the simulation (MP4)](experiments/06-simulation/Synapse-06.mp4) · [Trial 4 and how to run it](experiments/06-simulation/README.md) · [Journal 06](experiments/06-simulation/Journal-06.md)
 
-## Why pinch is still disconnected
+## The first time a tilt looked like a pinch
 
 I tipped my fingertips toward the camera without trying to pinch. The virtual gripper closed anyway. A fraction of a second later the tracker put my hand **71.84 cm** away. I was aiming for 40.
 
