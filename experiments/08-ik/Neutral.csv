@@ -1,0 +1,2 @@
+case,trial,seconds,shoulder_pan_deg,shoulder_lift_deg,elbow_flex_deg,wrist_flex_deg,wrist_roll_deg,gripper_deg
+neutral,4,0.0,4.5387636424625574e-12,0.03290076747282562,0.027742905318825582,0.007457343424963431,0.00038939837477034296,-0.00020261837281928229

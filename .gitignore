@@ -26,3 +26,5 @@ gesture-runs/
 /experiments/06-simulation/runs/
 !experiments/07-kinematics/results/*.png
 /experiments/07-kinematics/runs/
+!experiments/08-ik/results/*.png
+/experiments/08-ik/runs/

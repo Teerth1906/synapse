@@ -1,8 +1,20 @@
 # Synapse
 
-I’m building a webcam controller for an SO-101 arm. I can steer a cursor with my palm. Before connecting that to the arm, I wanted to know where the gripper could go and what might get in the way.
+I’m building a webcam controller for an SO-101 arm. My palm can steer a cursor on my MacBook. On the simulation side, I can give the arm a point in 3D and work out which way to turn each joint.
 
 ![The simulated SO-101 with the joints and gripper reference labeled](experiments/06-simulation/figures/atlas.png)
+
+## It took three tries to reach target 1543
+
+I saved 30 points from the workspace map below and hid the joint angles that got the arm there. My inverse kinematics solver reached 27 of them from the same starting pose.
+
+Target 1543 was the worst miss. The gripper ended up **200.56 mm away**. I changed the starting angles and tried again. This time it missed by 242.96 mm. On the third try it landed **0.052 mm** from the same point.
+
+![Errors for all 30 targets. The three tall lines show where changing the starting pose helped.](experiments/08-ik/results/04-Errors.png)
+
+Those three tall lines were the only targets that needed another try. After the retries, all 30 simulated positions were within 0.7 mm. I still had a problem with orientation. The solver could put the gripper in the right spot with the jaws facing two very different ways.
+
+[Explore the 30 poses and run the solver](experiments/08-ik/README.md) · [Journal 08](experiments/08-ik/Journal-08.md)
 
 ## The gripper was 192 mm off the floor. The arm still hit itself.
 

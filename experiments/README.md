@@ -59,6 +59,10 @@ After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing eac
 
 [Explore 3,000 poses](07-kinematics/README.md) · [Joint angles and contact IDs](07-kinematics/results/Workspace.csv) · [Full journal](07-kinematics/Journal-07.md)
 
+## 08 · Inverse kinematics
+
+[Three tries at target 1543](08-ik/README.md) · [All 30 results](08-ik/results/Results.csv) · [Full journal](08-ik/Journal-08.md)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.
