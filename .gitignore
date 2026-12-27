@@ -28,3 +28,6 @@ gesture-runs/
 /experiments/07-kinematics/runs/
 !experiments/08-ik/results/*.png
 /experiments/08-ik/runs/
+!experiments/09-live/results/*.png
+/experiments/09-live/runs/
+/experiments/09-live/latest-calibration.txt

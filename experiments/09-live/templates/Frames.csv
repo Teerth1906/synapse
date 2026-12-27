@@ -1,0 +1,1 @@
+frame,t_s,mode,state,trial,tracked,geometry,cx_px,cy_px,u,v,goal_x_mm,goal_y_mm,goal_z_mm,request_x_mm,request_y_mm,request_z_mm,actual_x_mm,actual_y_mm,actual_z_mm,ik_error_mm,target_error_mm,ik_steps,max_jump_deg,contacts,accepted,reason,pan_deg,lift_deg,elbow_deg,flex_deg,roll_deg,jaw_deg,read_ms,tracking_ms,ik_ms,render_ms,loop_ms

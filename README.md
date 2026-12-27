@@ -1,8 +1,16 @@
 # Synapse
 
-I’m building a webcam controller for an SO-101 arm. My palm can steer a cursor on my MacBook. On the simulation side, I can give the arm a point in 3D and work out which way to turn each joint.
+I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gripper left, right, up and down with my palm. For this first run I kept the reach and jaw opening fixed.
 
-![The simulated SO-101 with the joints and gripper reference labeled](experiments/06-simulation/figures/atlas.png)
+![Paused preview with the hand tracker, simulated arm and two markers showing where I’m aiming and where the gripper is](experiments/09-live/results/Hand-2058.png)
+
+## Why did it take me 2.45 seconds to move down 25 mm?
+
+I hit all 12 targets. The median time was 1.45 seconds, but on my eighth try I took a full second longer. When I plotted my hand and the gripper together, I could see that halfway down I’d moved my hand back up. The gripper followed me.
+
+I wanted 20 updates a second. I got 15.02. Drawing the arm half as often only brought that up to 15.30, so I’m keeping the full preview.
+
+[Try the webcam controller](experiments/09-live/README.md) · [See the trace](experiments/09-live/results/04-Trace.png) · [Journal 09](experiments/09-live/Journal-09.md)
 
 ## It took three tries to reach target 1543
 
@@ -28,11 +36,13 @@ The purple star is sample 2865, the farthest I got from the base horizontally at
 
 ## The shoulder went past 15°
 
+![The simulated SO-101 with the joints and gripper reference labeled](experiments/06-simulation/figures/atlas.png)
+
 I asked the shoulder for 15° and got 15.038° at the end of the move. When I went back through the samples, I found it had swung past 20° first. The point I was tracking on the gripper dipped **34 mm below its final height**.
 
 [Watch the simulation (MP4)](experiments/06-simulation/Synapse-06.mp4) · [Trial 4 and how to run it](experiments/06-simulation/README.md) · [Journal 06](experiments/06-simulation/Journal-06.md)
 
-## Why the gripper is still disconnected
+## Why pinch is still disconnected
 
 I tipped my fingertips toward the camera without trying to pinch. The virtual gripper closed anyway. A fraction of a second later the tracker put my hand **71.84 cm** away. I was aiming for 40.
 

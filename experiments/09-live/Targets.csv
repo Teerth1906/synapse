@@ -1,0 +1,13 @@
+trial,direction,dy_mm,dz_mm
+1,right,30,0
+2,up,0,25
+3,down,0,-25
+4,left,-30,0
+5,up,0,25
+6,left,-30,0
+7,right,30,0
+8,down,0,-25
+9,left,-30,0
+10,down,0,-25
+11,up,0,25
+12,right,30,0

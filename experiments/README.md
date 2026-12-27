@@ -63,6 +63,12 @@ After 2.4 seconds, the median apparent palm width was just 14.5 px. Dividing eac
 
 [Three tries at target 1543](08-ik/README.md) · [All 30 results](08-ik/results/Results.csv) · [Full journal](08-ik/Journal-08.md)
 
+## 09 · Steering the simulated arm
+
+I used the last pose as the starting point for the next one. I reached all 12 targets and the arm stayed put each time I took my hand out of view. I had to line up the markers and press Space to take control again.
+
+[Run the controller](09-live/README.md) · [Journal 09](09-live/Journal-09.md) · [Target times](09-live/results/Targets.csv)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

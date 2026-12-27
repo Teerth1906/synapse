@@ -1,0 +1,29 @@
+{
+  "mode": "live",
+  "neutral": [
+    391.4456854321452,
+    -0.9793838618943117,
+    245.9970363543266
+  ],
+  "half_spans": [
+    0.0,
+    40.0,
+    35.0
+  ],
+  "step_mm": 4,
+  "angle_deg": 5,
+  "ik_mm": 1,
+  "timeout_ms": 150,
+  "activation_s": 2,
+  "alignment_mm": 8,
+  "render": [
+    320,
+    240
+  ],
+  "camera": 0,
+  "frame": [
+    640,
+    480
+  ],
+  "extra_filter": false
+}
