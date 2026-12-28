@@ -75,6 +75,12 @@ I hit all 15 reach targets. My wrist turned the right way on every turn, but onl
 
 [Gesture lab](09.5-gestures/README.md) · [Journal 09.5](09.5-gestures/Journal-09.5.md) · [Roll measurements](09.5-gestures/results/gestures/Trials.csv)
 
+## 10 · How much delay would I trade for a steadier gripper?
+
+I recorded five holds with the arm paused, then replayed the same twelve reaches from Entry 09 through both filters. The exponential average added about 67 ms at the halfway point and cut median jitter by just 1.94%. I’d been aiming for 50%.
+
+[Repeat the analysis](10-filtering/README.md) · [Journal 10](10-filtering/Journal-10.md) · [Crossing times](10-filtering/results/Delay.csv)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

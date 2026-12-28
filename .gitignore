@@ -33,3 +33,5 @@ gesture-runs/
 /experiments/09-live/latest-calibration.txt
 !experiments/09.5-gestures/figures/*.png
 /experiments/09.5-gestures/runs/
+!experiments/10-filtering/figures/*.png
+/experiments/10-filtering/runs/

@@ -4,6 +4,18 @@ I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gr
 
 ![Paused preview with the hand tracker, simulated arm and two markers showing where I’m aiming and where the gripper is](experiments/09-live/results/Hand-2058.png)
 
+## I held my hand to the left. Why did the tracker see it move up?
+
+I tried two filters to steady the point my palm was asking the arm to reach. I expected averaging five frames to help most on my shakiest hold. Instead, the variation went from 1.955 mm to 2.034 mm.
+
+When I plotted just the height, I saw the requested position drift up **5.28 mm** over ten seconds. Both filters followed it. I can’t tell from the recording how much of that was my hand moving and how much was the tracker.
+
+![Vertical drift during the left and upper holds, with both filters following the raw signal](experiments/10-filtering/figures/05-Drift.png)
+
+The five-frame average also added about 136 ms to a typical reach in replay. I’m keeping the raw signal for now.
+
+[Run the comparison](experiments/10-filtering/README.md) · [Journal 10](experiments/10-filtering/Journal-10.md)
+
 ## I got five pinches in a row. Then I tipped my hand.
 
 I kept my thumb and index finger apart and bent my fingertips toward the webcam. At 2.44 seconds the controller asked for **1.89% opening**. It also put my hand 63 cm from the lens. I’d started around 40 cm away.

@@ -1,0 +1,1 @@
+Constant, step, three breaks and causality passed. First EMA step 16.962054 mm.

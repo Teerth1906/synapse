@@ -1,0 +1,6 @@
+attempt,pose,session,marker_frame,marker_t_s,window_start_s,window_end_s,total,valid,coverage_pct,max_gap_ms,mean_offset_mm,qualifies,notes
+H1,center,,,,,,,,,,,,
+H2,right,,,,,,,,,,,,
+H3,left,,,,,,,,,,,,
+H4,up,,,,,,,,,,,,
+H5,down,,,,,,,,,,,,
