@@ -1,0 +1,17 @@
+gesture,start_s,end_s,prompt
+open,0,2,OPEN
+pinch_calibration,0,2,PINCH
+steady,0,2,OPEN
+steady,2,4,STAY OPEN
+steady,4,6,OPEN
+pinch,0,2,OPEN
+pinch,2,4,PINCH
+pinch,4,6,OPEN
+tip,0,2,OPEN
+tip,2,4,TIP
+tip,4,6,HOLD TIP
+tip,6,8,OPEN
+tilted_pinch,0,2,OPEN
+tilted_pinch,2,4,TIP
+tilted_pinch,4,6,PINCH TIPPED
+tilted_pinch,6,8,OPEN

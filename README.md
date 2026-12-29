@@ -4,6 +4,16 @@ I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gr
 
 ![Paused preview with the hand tracker, simulated arm and two markers showing where I’m aiming and where the gripper is](experiments/09-live/results/Hand-2058.png)
 
+## I curled three fingers and the tracker still counted them as straight
+
+I tried making the controller wait for an open hand after a bad pinch. That cleared the 55 frames I’d saved from the first failure. Then I tipped my hand eight more times and never tripped the angle check once.
+
+I went back through the recordings to see what the code was throwing away. Measuring finger length in 3D brought back all 145 frames I’d lost in the last test. It also called my fingers straight for every frame of two curled holds. That’s why a pinch still can’t move the jaw in these tests.
+
+![Ten holds scored with image distance, 3D distance and knuckle angle](experiments/11.7-extension/figures/03-Trials.png)
+
+[11.5 · Waiting for an open hand](experiments/11.5-recovery/Journal-11.5.md) · [11.6 · Pinch or tilt?](experiments/11.6-pinch/Journal-11.6.md) · [11.7 · Curled fingers](experiments/11.7-extension/Journal-11.7.md)
+
 ## My pinch check worked one frame too early
 
 I tipped my fingers toward the webcam without trying to pinch. I’d added a rule that blocks a grip request when my palm tilts more than 30°. For one frame the tracker put me at 30.71°. The rule kicked in.
@@ -12,7 +22,7 @@ About 32 milliseconds later, the tracker put me back at 21.36°. That’s when m
 
 ![The brief block in Rule B comes just before both rules report a pinch](experiments/11-palm-angle/figures/02-Trace.png)
 
-I kept the jaw disconnected for this test. Next I want to see what happens if I have to show an open hand again before the controller will accept a pinch.
+I kept the jaw disconnected for this test. That one frame gave me the idea for the next test. What if I had to open my hand again first?
 
 [Replay the ten trials](experiments/11-palm-angle/README.md) · [Journal 11](experiments/11-palm-angle/Journal-11.md)
 

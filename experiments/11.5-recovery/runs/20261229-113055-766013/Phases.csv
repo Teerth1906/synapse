@@ -1,0 +1,18 @@
+gesture,start_s,end_s,prompt
+open,0,2,OPEN
+pinch_calibration,0,2,PINCH
+pinch,0,2,OPEN
+pinch,2,4,PINCH
+pinch,4,6,OPEN
+tip,0,2,OPEN
+tip,2,4,TIP
+tip,4,6,OPEN
+quick,0,2,OPEN
+quick,2,4,TIP
+quick,4,6,PINCH NOW
+quick,6,8,OPEN
+reopen,0,2,OPEN
+reopen,2,4,TIP
+reopen,4,6,SHOW OPEN
+reopen,6,8,PINCH
+reopen,8,10,OPEN

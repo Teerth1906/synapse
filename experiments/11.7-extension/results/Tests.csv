@@ -1,0 +1,11 @@
+case,expected,observed,passed,notes
+PIP degrees,"[180, 90, 150]","[180, 90, 150]",1,synthetic
+thresholds,"[0, 1, 1]","[0, 1, 1]",1,synthetic
+votes,"['PASS', 'REJECT']","['PASS', 'REJECT']",1,synthetic
+rotation,True,True,1,synthetic
+scale,True,True,1,synthetic
+missing,True,True,1,synthetic
+NaN,True,True,1,synthetic
+zero segment,True,True,1,synthetic
+gap,True,True,1,synthetic
+old rejection,False,False,1,synthetic

@@ -87,6 +87,25 @@ Both rules caught all five deliberate pinches. Only one of my two fingertip tilt
 
 [Journal 11](11-palm-angle/Journal-11.md) · [Replay the pilot](11-palm-angle/README.md) · [Trial scores](11-palm-angle/results/20261227-210050-323454/Trials.csv)
 
+## 11.5–11.7 · Where the pinch check breaks
+
+I followed the false pinch back through three checks. [Waiting for an open hand](11.5-recovery/Journal-11.5.md) helped on the old recording. [Comparing fingertip gaps](11.6-pinch/Journal-11.6.md) showed how often the code rejected my hand before it even got to the pinch. [Curling my fingers](11.7-extension/Journal-11.7.md) exposed the cost of letting more frames through.
+
+To rerun the analysis from this directory, use the [09.5 environment](09.5-gestures/README.md). These commands read the recorded numbers and overwrite the result tables. The scripts open compressed landmark files directly.
+
+```sh
+cd 11.5-recovery
+python analysis115.py reference
+python analysis115.py runs/20261229-113055-766013
+cd ../11.6-pinch
+python analysis116.py runs/20261229-142005-525090
+cd ../11.7-extension
+python analysis117.py --reference
+python analysis117.py runs/20261229-143658-061301
+```
+
+In 11.5 the earlier folder holds calibration and practice. I restarted the scored run at P1. Each folder includes the trial order, scoring criteria and plotting script.
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

@@ -1,0 +1,33 @@
+gesture,start_s,end_s,prompt
+open,0,2,OPEN
+pinch_calibration,0,2,PINCH
+steady,0,2,OPEN
+steady,2,4,OPEN
+steady,4,7,STAY FRONT
+steady,7,9,HOLD
+steady,9,11,RETURN
+pinch,0,2,OPEN
+pinch,2,4,PINCH
+pinch,4,7,STAY FRONT
+pinch,7,9,HOLD
+pinch,9,11,RETURN
+tip,0,2,OPEN
+tip,2,4,OPEN
+tip,4,7,SLOW TIP
+tip,7,9,HOLD
+tip,9,11,RETURN
+tip_pinch,0,2,OPEN
+tip_pinch,2,4,PINCH
+tip_pinch,4,7,SLOW TIP
+tip_pinch,7,9,HOLD
+tip_pinch,9,11,RETURN
+curl,0,2,OPEN
+curl,2,4,CURL
+curl,4,7,STAY FRONT
+curl,7,9,HOLD
+curl,9,11,RETURN
+tip_curl,0,2,OPEN
+tip_curl,2,4,CURL
+tip_curl,4,7,SLOW TIP
+tip_curl,7,9,HOLD
+tip_curl,9,11,RETURN

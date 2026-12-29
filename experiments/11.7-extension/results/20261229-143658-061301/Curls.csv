@@ -1,0 +1,10 @@
+trial,method,passes,isolated,common,eligible
+F1,pass2,0,0,30,1
+F1,pass3,0,0,30,1
+F1,pass_pip,0,0,30,1
+F2,pass2,0,0,30,1
+F2,pass3,30,0,30,1
+F2,pass_pip,0,0,30,1
+F3,pass2,1,1,30,1
+F3,pass3,30,0,30,1
+F3,pass_pip,0,0,30,1

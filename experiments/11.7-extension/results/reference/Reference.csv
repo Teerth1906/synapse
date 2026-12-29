@@ -1,0 +1,4 @@
+method,old_rejects,newly_admitted,rejected,unavailable
+pass2,145,0,145,0
+pass3,145,145,0,0
+pass_pip,145,0,145,0

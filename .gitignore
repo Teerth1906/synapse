@@ -38,3 +38,7 @@ gesture-runs/
 !experiments/11-palm-angle/figures/*.png
 /experiments/11-palm-angle/runs/
 /experiments/11-palm-angle/Checks.csv
+!experiments/11.5-recovery/figures/*.png
+!experiments/11.6-pinch/figures/*.png
+!experiments/11.7-extension/figures/*.png
+local-runs/

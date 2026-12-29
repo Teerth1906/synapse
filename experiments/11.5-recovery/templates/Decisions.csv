@@ -1,0 +1,1 @@
+session,trial,frame,time_s,phase_s,prompt,opening_pct,angle_deg,valid_joint,state_b,state_c,reason_c,open_samples,open_span_ms,armed,reset_source
