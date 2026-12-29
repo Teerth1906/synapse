@@ -1,0 +1,14 @@
+{
+  "angle_max": 30,
+  "close": 20,
+  "open": 35,
+  "max_age_ms": 150,
+  "ready_s": 1,
+  "frame": [
+    640,
+    480
+  ],
+  "camera": 0,
+  "version": "b1dd1dd3efc32da73f8712b49da8ca53d64d3914ec4ba90a7143cac66ae37d69",
+  "started": "2026-12-27T21:00:50.326233"
+}

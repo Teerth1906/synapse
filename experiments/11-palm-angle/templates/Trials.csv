@@ -1,0 +1,1 @@
+session,trial,gesture,distance_cm,attempt,protocol_deviation,action_rows,valid_a,valid_joint,coverage_pct,max_gap_ms,evaluable,blocked_pct,unknown_pct,clean_a,clean_b,close_a_s,close_b_s,delay_ms,preclose_a,preclose_b,false_a,false_b,confirmed_block,notes

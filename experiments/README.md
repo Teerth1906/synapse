@@ -81,6 +81,12 @@ I recorded five holds with the arm paused, then replayed the same twelve reaches
 
 [Repeat the analysis](10-filtering/README.md) · [Journal 10](10-filtering/Journal-10.md) · [Crossing times](10-filtering/results/Delay.csv)
 
+## 11 · Can a tilt look like a pinch?
+
+Both rules caught all five deliberate pinches. Only one of my two fingertip tilts had enough usable readings to compare them, and both rules got that one wrong.
+
+[Journal 11](11-palm-angle/Journal-11.md) · [Replay the pilot](11-palm-angle/README.md) · [Trial scores](11-palm-angle/results/20261227-210050-323454/Trials.csv)
+
 ## Repeat a run
 
 From the repository root, follow the [setup instructions](../README.md#try-the-cursor). Choose one command at a time.

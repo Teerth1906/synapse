@@ -35,3 +35,6 @@ gesture-runs/
 /experiments/09.5-gestures/runs/
 !experiments/10-filtering/figures/*.png
 /experiments/10-filtering/runs/
+!experiments/11-palm-angle/figures/*.png
+/experiments/11-palm-angle/runs/
+/experiments/11-palm-angle/Checks.csv

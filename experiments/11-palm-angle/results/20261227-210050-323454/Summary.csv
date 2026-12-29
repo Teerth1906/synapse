@@ -1,0 +1,6 @@
+gesture,attempts,evaluable,clean_a,clean_b,false_a_all,false_b_all,false_a_paired,false_b_paired,confirmed_blocks,paired_cycles,median_delay_ms,max_delay_ms
+pinch,5,5,5,5,0,0,0,0,0,5,0.0,0.0
+tip,2,1,0,0,1,1,1,1,0,0,,
+side,1,1,0,0,0,0,0,0,0,0,,
+reach,1,1,0,0,0,0,0,0,0,0,,
+fist,1,0,0,0,0,0,0,0,0,0,,

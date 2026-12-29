@@ -1,0 +1,19 @@
+id,trial,complete,protocol_deviation,notes
+C1,C1,1,,"30 valid, 30 normals, accepted=True"
+C2,C2,1,,"30 valid, 30 normals, accepted=True"
+C3,C3,1,,"29 valid, 29 normals, accepted=True"
+C4,C4,1,,"30 valid, 30 normals, accepted=True"
+C5,C5,1,,"26 valid, 26 normals, accepted=True"
+C6,C6,1,,"25 valid, 25 normals, accepted=True"
+Practice-pinch,Practice-pinch,1,,practice
+Practice-tip,Practice-tip,1,,practice
+P01,P01,1,0,self-report
+R01,R01,1,0,self-report
+P02,P02,1,0,self-report
+F01,F01,1,0,self-report
+P03,P03,1,0,self-report
+P04,P04,1,0,self-report
+T01,T01,1,0,self-report
+S01,S01,1,0,self-report
+P05,P05,1,0,self-report
+T02,T02,1,0,self-report

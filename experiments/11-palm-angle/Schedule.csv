@@ -1,0 +1,47 @@
+id,block,mode,gesture,distance_cm,seconds
+C1,0,calibration,open,40,2
+C2,0,calibration,open,40,2
+C3,0,calibration,open,40,2
+C4,0,calibration,pinch,40,2
+C5,0,calibration,pinch,40,2
+C6,0,calibration,pinch,40,2
+R01,1,scored,reach,40 to 30,6
+P01,1,scored,pinch,40,6
+P02,1,scored,pinch,40,6
+F01,1,scored,fist,40,6
+P03,1,scored,pinch,50,6
+P04,1,scored,pinch,30,6
+T01,1,scored,tip,40,6
+S01,1,scored,side,40,6
+P05,1,scored,pinch,40,6
+T02,1,scored,tip,40,6
+P06,2,scored,pinch,40,6
+P07,2,scored,pinch,40,6
+R02,2,scored,reach,40 to 50,6
+P08,2,scored,pinch,50,6
+S02,2,scored,side,40,6
+T03,2,scored,tip,40,6
+P09,2,scored,pinch,30,6
+F02,2,scored,fist,40,6
+T04,2,scored,tip,40,6
+P10,2,scored,pinch,40,6
+F03,3,scored,fist,40,6
+R03,3,scored,reach,40 to 30,6
+P11,3,scored,pinch,40,6
+P12,3,scored,pinch,40,6
+P13,3,scored,pinch,30,6
+T05,3,scored,tip,40,6
+P14,3,scored,pinch,50,6
+S03,3,scored,side,40,6
+T06,3,scored,tip,40,6
+P15,3,scored,pinch,40,6
+T07,4,scored,tip,40,6
+P16,4,scored,pinch,50,6
+P17,4,scored,pinch,30,6
+F04,4,scored,fist,40,6
+R04,4,scored,reach,40 to 50,6
+T08,4,scored,tip,40,6
+P18,4,scored,pinch,40,6
+S04,4,scored,side,40,6
+P19,4,scored,pinch,40,6
+P20,4,scored,pinch,40,6

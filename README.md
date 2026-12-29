@@ -4,6 +4,18 @@ I’m using my MacBook webcam to steer a simulated SO-101 arm. I can move the gr
 
 ![Paused preview with the hand tracker, simulated arm and two markers showing where I’m aiming and where the gripper is](experiments/09-live/results/Hand-2058.png)
 
+## My pinch check worked one frame too early
+
+I tipped my fingers toward the webcam without trying to pinch. I’d added a rule that blocks a grip request when my palm tilts more than 30°. For one frame the tracker put me at 30.71°. The rule kicked in.
+
+About 32 milliseconds later, the tracker put me back at 21.36°. That’s when my thumb and index finger looked close enough to count as a pinch. Both versions of the code said “closed” for the next 55 frames.
+
+![The brief block in Rule B comes just before both rules report a pinch](experiments/11-palm-angle/figures/02-Trace.png)
+
+I kept the jaw disconnected for this test. Next I want to see what happens if I have to show an open hand again before the controller will accept a pinch.
+
+[Replay the ten trials](experiments/11-palm-angle/README.md) · [Journal 11](experiments/11-palm-angle/Journal-11.md)
+
 ## I held my hand to the left. Why did the tracker see it move up?
 
 I tried two filters to steady the point my palm was asking the arm to reach. I expected averaging five frames to help most on my shakiest hold. Instead, the variation went from 1.955 mm to 2.034 mm.
